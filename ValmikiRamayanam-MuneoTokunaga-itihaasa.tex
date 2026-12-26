@@ -1,0 +1,18 @@
+% !TeX program = XeLaTeX
+% Ornate Kindle Scribe edition. Design: ../itihaasa-styles/itihaasa.sty  Build: bash ../itihaasa-styles/build.sh
+\documentclass[oneside,12pt]{book}
+\usepackage{../itihaasa-styles/itihaasa}
+
+\begin{document}\bodysize
+\opener{श्रीमद्वाल्मीकीये आदिकाव्ये}{श्रीमद्रामायणम्}{समीक्षित-पाठः}
+\storycontents
+\renewcommand{\Book}{श्रीमद्रामायणे}
+\let\chapt\kanda
+\inputbook{TeX/1-BalaKanda}
+\inputbook{TeX/2-AyodhyaKanda}
+\inputbook{TeX/3-AranyaKanda}
+\inputbook{TeX/4-KishkindhaKanda}
+\inputbook{TeX/5-SundaraKanda}
+\inputbook{TeX/6-YuddhaKanda}
+\inputbook{TeX/7-UttaraKanda}
+\end{document}
